@@ -1,0 +1,37 @@
+
+# Compilação
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# JetBrains Rider
+.idea/
+
+# Arquivos temporários
+*.tmp
+*.log
+*.cache
+
+# Configurações locais e segredos
+.env
+.env.*
+!.env.example
+secrets.json
+appsettings.Development.json
+appsettings.Local.json
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
+desktop.ini

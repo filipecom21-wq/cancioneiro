@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Cancioneiro.Application/Cancioneiro.Application.csproj" />
+  <Project Path="Cancioneiro.Domain/Cancioneiro.Domain.csproj" />
+  <Project Path="Cancioneiro.Infrastructure/Cancioneiro.Infrastructure.csproj" />
+  <Project Path="Cancioneiro.Presentation.Console/Cancioneiro.Presentation.Console.csproj" />
+  <Project Path="Cancioneiro.Tests/Cancioneiro.Tests.csproj" />
+</Solution>

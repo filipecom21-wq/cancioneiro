@@ -3,6 +3,8 @@ using Cancioneiro.Domain;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
+using Cancioneiro.Application.Interfaces;
+using Cancioneiro.Infrastructure.Security;
 
 namespace Cancioneiro.Infrastructure.DependencyInjection;
 
@@ -18,6 +20,7 @@ public static class InfrastructureServiceExtensions
             services.AddScoped<IComposicaoRepository, ComposicaoRepository>();
             services.AddScoped<IUsuarioRepository, UsuarioRepository>();
             services.AddScoped<IUnitOfWork, UnitOfWork>();
+            services.AddScoped<ISenhaHasher, SenhaHasher>();
 
         return services;
     }
